@@ -1,0 +1,372 @@
+/* Material Design 3 Flat Tonal Theme (Auto Light / Dark, zero shadows, zero glow) */
+
+#keyboard.osk-editor-panel {
+  padding: 6px 8px 8px 8px;
+  box-shadow: none;
+}
+
+#keyboard.osk-editor-floating {
+  border-radius: 24px;
+  box-shadow: none;
+}
+
+/* Top bar: Settings + Dock/Float (left) | M3 Drag Pill (center) | Hide (right)
+ * Exact vertical centering between keyboard top edge (6px) and row-1 keycaps (6px):
+ * spacing-0 (1px key pad) -> margin-bottom 5px => 6px
+ * spacing-1 (2px key pad) -> margin-bottom 4px => 6px
+ * spacing-2 (4px key pad) -> margin-bottom 2px => 6px
+ */
+.osk-editor-topbar {
+  height: 30px;
+  margin: 0 2px 4px 2px;
+}
+
+#keyboard.osk-editor-spacing-0 .osk-editor-topbar { margin-bottom: 5px; }
+#keyboard.osk-editor-spacing-1 .osk-editor-topbar { margin-bottom: 4px; }
+#keyboard.osk-editor-spacing-2 .osk-editor-topbar { margin-bottom: 2px; }
+
+.osk-editor-drag-area {
+  min-height: 30px;
+  border-radius: 999px;
+}
+
+.osk-editor-pill {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.osk-editor-controls {
+  padding: 0 2px;
+}
+
+.osk-editor-top-left {
+  spacing: 4px;
+}
+
+.osk-editor-top-btn {
+  width: 36px;
+  height: 28px;
+  padding: 0;
+  border-radius: 999px;
+  border: none;
+  box-shadow: none;
+}
+
+.osk-editor-top-icon {
+  icon-size: 16px;
+}
+
+/* Integrated bottom-row language key & inverted-T arrow cluster */
+.osk-editor-lang-box {
+  spacing: 4px;
+}
+
+.osk-editor-lang-icon {
+  icon-size: 0.92em;
+}
+
+.osk-editor-lang-label {
+  font-size: 0.78em;
+  font-weight: 700;
+}
+
+.osk-editor-arrow-grid {
+  padding: 0;
+}
+
+#keyboard.osk-editor-panel .keyboard-key.osk-editor-arrow-key {
+  min-width: 0;
+  min-height: 0;
+  border-radius: 10px;
+  padding: 0;
+  box-shadow: none;
+}
+
+#keyboard.osk-editor-panel .keyboard-key.osk-editor-arrow-half {
+  min-width: 0;
+  min-height: 0;
+  border-radius: 7px;
+  padding: 0;
+}
+
+.osk-editor-arrow-icon {
+  icon-size: 0.95em;
+}
+
+.osk-editor-arrow-icon-half {
+  icon-size: 0.72em;
+}
+
+/* Base M3 key geometry (flat, no shadow, no glow, zero min-height bloat) */
+#keyboard.osk-editor-panel .keyboard-key {
+  min-width: 0;
+  min-height: 0;
+  padding: 0 2px;
+  font-size: 1.15em;
+  font-weight: 500;
+  border-radius: 12px;
+  border: none;
+  box-shadow: none;
+}
+
+#keyboard.osk-editor-panel .keyboard-key StIcon {
+  icon-size: 1.20em;
+}
+
+#keyboard.osk-editor-panel .emoji-page .keyboard-key {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+#keyboard.osk-editor-spacing-0 .key-container { padding: 1px; }
+#keyboard.osk-editor-spacing-1 .key-container { padding: 2px; }
+#keyboard.osk-editor-spacing-2 .key-container { padding: 4px; }
+
+#keyboard.osk-editor-panel .word-suggestions {
+  min-height: 0;
+  spacing: 6px;
+  padding: 0 4px 4px 4px;
+}
+
+#keyboard.osk-editor-panel .word-suggestions StButton {
+  margin: 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+/* =========================================================
+ * M3 Dark Flat Tonal Palette
+ * ========================================================= */
+#keyboard.osk-editor-panel.osk-editor-dark {
+  background-color: #1d1b20;
+  border-top: 1px solid #49454f;
+}
+
+#keyboard.osk-editor-floating.osk-editor-dark {
+  border: 1px solid #49454f;
+}
+
+#keyboard.osk-editor-floating.osk-editor-dark.osk-editor-dragging {
+  border-color: -st-accent-color;
+}
+
+#keyboard.osk-editor-dark .osk-editor-pill {
+  background-color: #938f99;
+}
+
+#keyboard.osk-editor-dark .osk-editor-drag-area:hover .osk-editor-pill {
+  background-color: #cac4d0;
+}
+
+#keyboard.osk-editor-dark .osk-editor-top-btn {
+  color: #cac4d0;
+  background-color: #2b2930;
+}
+
+#keyboard.osk-editor-dark .osk-editor-top-btn:hover {
+  color: #e6e0e9;
+  background-color: #38353f;
+}
+
+#keyboard.osk-editor-dark .osk-editor-top-btn:active,
+#keyboard.osk-editor-dark .osk-editor-top-btn.osk-editor-key-pressed {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #2b2930, 55%);
+}
+
+#keyboard.osk-editor-dark .osk-editor-top-btn.osk-editor-top-btn-active {
+  color: #e6e0e9;
+  background-color: st-mix(-st-accent-color, #2b2930, 26%);
+}
+
+#keyboard.osk-editor-dark .osk-editor-top-btn.osk-editor-top-btn-active:hover {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #36343b, 36%);
+}
+
+#keyboard.osk-editor-dark .keyboard-key {
+  color: #e6e0e9;
+  background-color: #36343b;
+}
+
+#keyboard.osk-editor-dark .keyboard-key:hover {
+  color: #ffffff;
+  background-color: #44414a;
+}
+
+#keyboard.osk-editor-dark .keyboard-key:active,
+#keyboard.osk-editor-dark .keyboard-key.osk-editor-key-pressed {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #36343b, 70%);
+}
+
+#keyboard.osk-editor-dark .keyboard-key.default-key {
+  color: #cac4d0;
+  background-color: #2b2930;
+}
+
+#keyboard.osk-editor-dark .keyboard-key.default-key:hover {
+  color: #e6e0e9;
+  background-color: #38353f;
+}
+
+#keyboard.osk-editor-dark .keyboard-key.default-key:active,
+#keyboard.osk-editor-dark .keyboard-key.default-key.osk-editor-key-pressed {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #2b2930, 70%);
+}
+
+#keyboard.osk-editor-dark .keyboard-key.osk-editor-lang-key {
+  color: #e6e0e9;
+  background-color: st-mix(-st-accent-color, #2b2930, 24%);
+}
+
+#keyboard.osk-editor-dark .keyboard-key.osk-editor-lang-key:hover {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #36343b, 34%);
+}
+
+#keyboard.osk-editor-dark .keyboard-key.osk-editor-lang-key:active,
+#keyboard.osk-editor-dark .keyboard-key.osk-editor-lang-key.osk-editor-key-pressed {
+  color: #ffffff;
+  background-color: st-mix(-st-accent-color, #2b2930, 72%);
+}
+
+#keyboard.osk-editor-dark .emoji-page .keyboard-key:hover {
+  background-color: #36343b;
+}
+
+#keyboard.osk-editor-dark .word-suggestions StButton {
+  color: #e6e0e9;
+  background-color: #2b2930;
+}
+
+#keyboard.osk-editor-dark .word-suggestions StButton:hover {
+  background-color: #38353f;
+}
+
+/* =========================================================
+ * M3 Light Flat Tonal Palette
+ * ========================================================= */
+#keyboard.osk-editor-panel.osk-editor-light {
+  background-color: #f3edf7;
+  border-top: 1px solid #cac4d0;
+}
+
+#keyboard.osk-editor-floating.osk-editor-light {
+  border: 1px solid #cac4d0;
+}
+
+#keyboard.osk-editor-floating.osk-editor-light.osk-editor-dragging {
+  border-color: -st-accent-color;
+}
+
+#keyboard.osk-editor-light .osk-editor-pill {
+  background-color: #79747e;
+}
+
+#keyboard.osk-editor-light .osk-editor-drag-area:hover .osk-editor-pill {
+  background-color: #49454f;
+}
+
+#keyboard.osk-editor-light .osk-editor-top-btn {
+  color: #49454f;
+  background-color: #e6e0e9;
+}
+
+#keyboard.osk-editor-light .osk-editor-top-btn:hover {
+  color: #1d1b20;
+  background-color: #dad3e0;
+}
+
+#keyboard.osk-editor-light .osk-editor-top-btn:active,
+#keyboard.osk-editor-light .osk-editor-top-btn.osk-editor-key-pressed {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 40%);
+}
+
+#keyboard.osk-editor-light .osk-editor-top-btn.osk-editor-top-btn-active {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 24%);
+}
+
+#keyboard.osk-editor-light .osk-editor-top-btn.osk-editor-top-btn-active:hover {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 34%);
+}
+
+#keyboard.osk-editor-light .keyboard-key {
+  color: #1d1b20;
+  background-color: #ffffff;
+}
+
+#keyboard.osk-editor-light .keyboard-key:hover {
+  color: #1d1b20;
+  background-color: #ece6f0;
+}
+
+#keyboard.osk-editor-light .keyboard-key:active,
+#keyboard.osk-editor-light .keyboard-key.osk-editor-key-pressed {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #ffffff, 42%);
+}
+
+#keyboard.osk-editor-light .keyboard-key.default-key {
+  color: #49454f;
+  background-color: #e6e0e9;
+}
+
+#keyboard.osk-editor-light .keyboard-key.default-key:hover {
+  color: #1d1b20;
+  background-color: #dad3e0;
+}
+
+#keyboard.osk-editor-light .keyboard-key.default-key:active,
+#keyboard.osk-editor-light .keyboard-key.default-key.osk-editor-key-pressed {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 45%);
+}
+
+#keyboard.osk-editor-light .keyboard-key.osk-editor-lang-key {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 22%);
+}
+
+#keyboard.osk-editor-light .keyboard-key.osk-editor-lang-key:hover {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 32%);
+}
+
+#keyboard.osk-editor-light .keyboard-key.osk-editor-lang-key:active,
+#keyboard.osk-editor-light .keyboard-key.osk-editor-lang-key.osk-editor-key-pressed {
+  color: #1d1b20;
+  background-color: st-mix(-st-accent-color, #e6e0e9, 52%);
+}
+
+#keyboard.osk-editor-light .emoji-page .keyboard-key:hover {
+  background-color: #ffffff;
+}
+
+#keyboard.osk-editor-light .word-suggestions StButton {
+  color: #1d1b20;
+  background-color: #e6e0e9;
+}
+
+#keyboard.osk-editor-light .word-suggestions StButton:hover {
+  background-color: #dad3e0;
+}
+
+/* Highest-priority active / latched states (flat M3 accent, no glow) */
+#keyboard.osk-editor-panel .osk-editor-pill.osk-editor-pill-active {
+  background-color: -st-accent-color;
+  box-shadow: none;
+}
+
+#keyboard.osk-editor-panel .keyboard-key.default-key:latched {
+  color: #ffffff;
+  background-color: -st-accent-color;
+  box-shadow: none;
+}

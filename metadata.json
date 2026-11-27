@@ -1,0 +1,8 @@
+{
+  "uuid": "osk-layout-editor@local",
+  "name": "On-Screen Keyboard Editor",
+  "description": "คีย์บอร์ดลอย/ติดขอบล่างสไตล์ Material Design 3 ปรับขนาดด้วยการลากแถบด้านบน รองรับการสั่นจอย (ROG Ally / Xbox) แอนิเมชันปุ่มกด ปุ่มเปลี่ยนภาษาและลูกศร T-คว่ำในแถว Spacebar",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.osk-layout-editor",
+  "version": 8
+}

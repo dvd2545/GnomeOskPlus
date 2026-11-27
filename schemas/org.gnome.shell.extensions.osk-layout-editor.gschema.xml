@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.osk-layout-editor" path="/org/gnome/shell/extensions/osk-layout-editor/">
+    <key name="floating" type="b">
+      <default>true</default>
+      <summary>Float the on-screen keyboard</summary>
+    </key>
+    <key name="floating-position" type="(dd)">
+      <default>(0.5, 1.0)</default>
+      <summary>Relative keyboard position within the monitor work area</summary>
+    </key>
+    <key name="key-spacing" type="u">
+      <range min="0" max="2"/>
+      <default>1</default>
+      <summary>Compact, regular, or wide key spacing</summary>
+    </key>
+    <key name="font-scale" type="u">
+      <range min="80" max="160"/>
+      <default>100</default>
+      <summary>Key label font size percentage</summary>
+    </key>
+    <key name="key-scale" type="u">
+      <range min="75" max="130"/>
+      <default>100</default>
+      <summary>Keyboard and key size percentage</summary>
+    </key>
+    <key name="haptic-feedback" type="b">
+      <default>true</default>
+      <summary>Enable gamepad haptic feedback on key press</summary>
+    </key>
+    <key name="haptic-strength" type="u">
+      <range min="10" max="100"/>
+      <default>55</default>
+      <summary>Gamepad haptic feedback intensity percentage</summary>
+    </key>
+  </schema>
+</schemalist>
